@@ -10,6 +10,6 @@
 
 **NodeJS**
 
-**debian** `sudo apt install nodejs`
+> **debian** `sudo apt install nodejs`
 
-**centos** `sudo yum install nodejs`
+> **centos** `sudo yum install nodejs`
