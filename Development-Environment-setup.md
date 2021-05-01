@@ -13,3 +13,5 @@
 > **debian** `sudo apt install nodejs`
 
 > **centos** `sudo yum install nodejs`
+
+**Yarn** `npm install --global yarn`
