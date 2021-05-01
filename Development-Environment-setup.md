@@ -4,7 +4,7 @@
 `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh` 
 
 **Solana**
-`https://docs.solana.com/cli/install-solana-cli-tools#use-solanas-install-tool`
+`sh -c "$(curl -sSfL https://release.solana.com/v1.6.6/install)`
 
 ## Front End options
 
