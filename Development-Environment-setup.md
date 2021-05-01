@@ -9,3 +9,7 @@
 ## Front End options
 
 **NodeJS**
+
+**debian** `sudo apt install nodejs`
+
+**centos** `sudo yum install nodejs`
